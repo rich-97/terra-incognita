@@ -8,7 +8,7 @@ Sin tech ni automatización. Solo salir a ver qué hay, y sobrevivirlo.
 
 Este repo **no contiene los archivos** — guarda la lista con versión, URL y hash de cada uno
 ([`mods.json`](mods.json)) y un script que los descarga. Así el repo pesa kilobytes en vez de
-383 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
+382 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ Este repo **no contiene los archivos** — guarda la lista con versión, URL y h
 | **Resource packs** | 11 |
 | **Shaders** | 2 (opcional, uno por sistema) |
 | **RAM recomendada** | 6 GB mínimo, 8 GB cómodo |
-| **Peso en disco** | ~383 MB |
+| **Peso en disco** | ~382 MB |
 
 ---
 
