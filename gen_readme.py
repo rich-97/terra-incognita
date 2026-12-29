@@ -96,6 +96,7 @@ D = {
  "straw-statues": ("qol", "Estatuas con la skin de cualquier jugador para decorar builds."),
  "better-third-person": ("qol", "Cámara en tercera persona que rota independiente del cuerpo. Solo cliente."),
  "tl_skin_cape_forge_1.20_1.20.1-1.32.jar": ("qol", "Skins y capas de TLauncher en cuentas no premium. Solo cliente, específico de TLauncher."),
+ "controllable-forge-1.20.1-0.21.9.jar": ("qol", "Soporte de mando (gamepad): Xbox, PlayStation y genéricos, con perfiles y binds propios. Solo cliente."),
 
  # --- Mecánicas, movilidad y ambiente ---
  "comforts": ("gameplay", "Sacos de dormir (dormís sin cambiar el punto de respawn) y hamacas."),
@@ -124,7 +125,7 @@ D = {
  "cristel-lib": ("lib", "Librería para configurar estructuras y datapacks en runtime."),
  "forgeendertech": ("lib", "Librería base de los mods de Endertech (Large Ore Deposits)."),
  "resourceful-config": ("lib", "Librería de configuración multiplataforma."),
- "framework-forge-1.20.1-0.7.6.jar": ("lib", "Librería de MrCrayfish (Goblin Traders y otros)."),
+ "framework-forge-1.20.1-0.7.15.jar": ("lib", "Librería de MrCrayfish (Goblin Traders, Controllable y otros)."),
  "entity-model-features": ("lib", "Permite modelos de entidad personalizados (CEM) sin OptiFine. Lo necesitan Fresh Animations y Better Dogs."),
  "entitytexturefeatures": ("lib", "Permite texturas de entidad variables y emisivas (CET) sin OptiFine. Va de la mano con EMF."),
  "embeddium": ("qol", "Port de Sodium para Forge: reescribe el renderizado y sube bastante los FPS. Sirve aunque nunca uses shaders."),

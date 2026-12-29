@@ -2,23 +2,23 @@
 
 > *«…y de aquí en adelante, tierra desconocida.»*
 
-Modpack de exploración para **Minecraft 1.20.1** con **Forge**: 112 mods que rehacen
+Modpack de exploración para **Minecraft 1.20.1** con **Forge**: 113 mods que rehacen
 el mundo vanilla entero — cada estructura, las tres dimensiones y buena parte de los mobs.
 Sin tech ni automatización. Solo salir a ver qué hay, y sobrevivirlo.
 
 Este repo **no contiene los archivos** — guarda la lista con versión, URL y hash de cada uno
 ([`mods.json`](mods.json)) y un script que los descarga. Así el repo pesa kilobytes en vez de
-375 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
+383 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
 
 | | |
 |---|---|
 | **Minecraft** | 1.20.1 |
 | **Mod loader** | Forge 47.x (última recomendada) |
-| **Mods** | 112 (119 automáticos + 6 manuales) |
+| **Mods** | 113 (119 automáticos + 7 manuales) |
 | **Resource packs** | 11 |
 | **Shaders** | 2 (opcional, uno por sistema) |
 | **RAM recomendada** | 6 GB mínimo, 8 GB cómodo |
-| **Peso en disco** | ~375 MB |
+| **Peso en disco** | ~383 MB |
 
 ---
 
@@ -38,7 +38,7 @@ dependencias: es todo librería estándar. Funciona igual en macOS, Linux y Wind
 Descarga todo en `./mods`, `./resourcepacks` y `./shaderpacks`, verificando el SHA1 de
 cada archivo. Si ya los tenías, solo baja lo que cambió.
 
-### 2. Los 6 mods que faltan
+### 2. Los 7 mods que faltan
 
 No están en Modrinth, hay que bajarlos a mano de CurseForge y ponerlos en `./mods`:
 
@@ -48,6 +48,7 @@ No están en Modrinth, hay que bajarlos a mano de CurseForge y ponerlos en `./mo
 - **Goblin Traders**
 - **Sky Villages**
 - **TLSkinCape (TLauncher)**
+- **Controllable**
 
 ### 3. Según tu launcher
 
@@ -164,13 +165,14 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 
 ### 🧭 Calidad de vida e interfaz
 
-*Información en pantalla y menos fricción.* — **24 mods**
+*Información en pantalla y menos fricción.* — **25 mods**
 
 | Mod | Qué hace | Fuente |
 |---|---|---|
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Muestra saturación y cuánta hambre te da cada comida antes de comerla. | Modrinth |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | Menú completo para posar armor stands. Funciona hasta en servers vanilla. | Modrinth |
 | [Better Third Person](https://modrinth.com/mod/better-third-person) | Cámara en tercera persona que rota independiente del cuerpo. Solo cliente. | Modrinth · cliente |
+| [Controllable](https://www.curseforge.com/minecraft/search?search=Controllable) | Soporte de mando (gamepad): Xbox, PlayStation y genéricos, con perfiles y binds propios. Solo cliente. | CurseForge |
 | [Easy Anvils](https://modrinth.com/mod/easy-anvils) | Yunques sin el castigo de reparación acumulativo y con costes justos. | Modrinth |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | La mesa de encantar conserva los ítems al cerrarla y permite re-tirar encantamientos. | Modrinth |
 | [Effect Insights](https://modrinth.com/mod/effect-insights) | Describe los efectos de pociones y comidas directamente en el tooltip. | Modrinth · cliente |
@@ -227,7 +229,7 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 | [CreativeCore](https://modrinth.com/mod/creativecore) | Librería de AmbientSounds y otros mods de CreativeMD. | Modrinth |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | Librería para configurar estructuras y datapacks en runtime. | Modrinth |
 | [ForgeEndertech](https://modrinth.com/mod/forgeendertech) | Librería base de los mods de Endertech (Large Ore Deposits). | Modrinth |
-| [Framework (MrCrayfish)](https://www.curseforge.com/minecraft/search?search=Framework) | Librería de MrCrayfish (Goblin Traders y otros). | CurseForge |
+| [Framework (MrCrayfish)](https://www.curseforge.com/minecraft/search?search=Framework) | Librería de MrCrayfish (Goblin Traders, Controllable y otros). | CurseForge |
 | [Geckolib](https://modrinth.com/mod/geckolib) | Motor de animaciones 3D. Lo usan casi todos los mods de mobs. | Modrinth |
 | [Iceberg](https://modrinth.com/mod/iceberg) | Librería de eventos y utilidades de render (Legendary Tooltips). | Modrinth |
 | [Konkrete](https://modrinth.com/mod/konkrete) | Librería de utilidades de interfaz. La necesita Just Zoom. | Modrinth |
