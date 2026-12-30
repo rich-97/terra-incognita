@@ -4790,5 +4790,165 @@
     "search_query": "Controllable",
     "title": "Controllable",
     "type": "mod"
+  },
+  {
+    "file": "waystones-forge-1.20.1-14.1.21.jar",
+    "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+    "size": 536782,
+    "local": {
+      "modId": "waystones",
+      "displayName": "waystones",
+      "description": "",
+      "version": "14.1.21+forge-1.20.1",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "waystones",
+    "slug": "waystones",
+    "title": "waystones",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+    "sha1_remote": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+    "filename": "waystones-forge-1.20.1-14.1.21.jar"
+  },
+  {
+    "file": "FarmersDelight-1.20.1-1.3.4.jar",
+    "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+    "size": 3311051,
+    "local": {
+      "modId": "farmers-delight",
+      "displayName": "farmers-delight",
+      "description": "",
+      "version": "1.20.1-1.3.4",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "farmers-delight",
+    "slug": "farmers-delight",
+    "title": "farmers-delight",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+    "sha1_remote": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+    "filename": "FarmersDelight-1.20.1-1.3.4.jar"
+  },
+  {
+    "file": "Quark-4.0-462.jar",
+    "sha1": "9b0fb82995622a0070c00827c698c43b49d9d14b",
+    "size": 14935230,
+    "local": {
+      "modId": "quark",
+      "displayName": "quark",
+      "description": "",
+      "version": "1.20.1-4.0-462",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "quark",
+    "slug": "quark",
+    "title": "quark",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/DijQLauD/Quark-4.0-462.jar",
+    "sha1_remote": "9b0fb82995622a0070c00827c698c43b49d9d14b",
+    "filename": "Quark-4.0-462.jar"
+  },
+  {
+    "file": "Botania-1.20.1-457-FORGE.jar",
+    "sha1": "5a801fb73ea1d3f0ca360040a8d6f23a51d7a074",
+    "size": 12227976,
+    "local": {
+      "modId": "botania",
+      "displayName": "botania",
+      "description": "",
+      "version": "1.20.1-457-forge",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "botania",
+    "slug": "botania",
+    "title": "botania",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/LzFW92ei/Botania-1.20.1-457-FORGE.jar",
+    "sha1_remote": "5a801fb73ea1d3f0ca360040a8d6f23a51d7a074",
+    "filename": "Botania-1.20.1-457-FORGE.jar"
+  },
+  {
+    "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+    "sha1": "526e788a9b38afc5171fab49b64a5a54e1bb25d7",
+    "size": 276231,
+    "local": {
+      "modId": "just-enough-resources-jer",
+      "displayName": "just-enough-resources-jer",
+      "description": "",
+      "version": "1.4.0.247",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "just-enough-resources-jer",
+    "slug": "just-enough-resources-jer",
+    "title": "just-enough-resources-jer",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar",
+    "sha1_remote": "526e788a9b38afc5171fab49b64a5a54e1bb25d7",
+    "filename": "JustEnoughResources-1.20.1-1.4.0.247.jar"
+  },
+  {
+    "file": "Zeta-1.0-31.jar",
+    "sha1": "8c4a8ef0444b53ff408d5b89126285031081d92f",
+    "size": 1006518,
+    "local": {
+      "modId": "zeta",
+      "displayName": "Zeta",
+      "description": "",
+      "version": "1.0-31",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "zeta",
+    "slug": "zeta",
+    "title": "Zeta",
+    "type": "mod",
+    "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/mSER3jBI/Zeta-1.0-31.jar",
+    "sha1_remote": "8c4a8ef0444b53ff408d5b89126285031081d92f",
+    "filename": "Zeta-1.0-31.jar"
+  },
+  {
+    "file": "Patchouli-1.20.1-85-FORGE.jar",
+    "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+    "size": 642732,
+    "local": {
+      "modId": "patchouli",
+      "displayName": "patchouli",
+      "description": "",
+      "version": "1.20.1-85-forge",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "patchouli",
+    "slug": "patchouli",
+    "title": "patchouli",
+    "type": "mod",
+    "url": null,
+    "sha1_remote": "d4614507d6e4c7cb464bba5eca891978272062ef",
+    "filename": "Patchouli-1.20.1-85-FORGE.jar"
+  },
+  {
+    "file": "curios-forge-5.14.1+1.20.1.jar",
+    "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+    "size": 398066,
+    "local": {
+      "modId": "curios",
+      "displayName": "curios",
+      "description": "",
+      "version": "5.14.1+1.20.1",
+      "loader": "forge"
+    },
+    "source": "modrinth",
+    "search_query": "curios",
+    "slug": "curios",
+    "title": "curios",
+    "type": "mod",
+    "url": null,
+    "sha1_remote": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+    "filename": "curios-forge-5.14.1+1.20.1.jar"
   }
 ]

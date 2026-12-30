@@ -131,6 +131,14 @@ D = {
  "embeddium": ("qol", "Port de Sodium para Forge: reescribe el renderizado y sube bastante los FPS. Sirve aunque nunca uses shaders."),
  "konkrete": ("lib", "Librería de utilidades de interfaz. La necesita Just Zoom."),
  "oculus": ("qol", "Port de Iris para Forge: es lo que hace que la carpeta `shaderpacks/` exista. Necesita Embeddium."),
+ "waystones": ("qol", "Piedras de retorno y teletransporte entre bases. Solo cliente."),
+ "farmers-delight": ("gameplay", "Cocina, cultivos y bloques de granja para vivir de la tierra."),
+ "quark": ("qol", "Mejoras pequeñas y pulido de vanilla sin cambiar la esencia."),
+ "botania": ("gameplay", "Magia basada en flores y maná: sin máquinas ni automatización."),
+ "just-enough-resources-jer": ("qol", "Muestra minerales y objetos en JEI con su lugar de generación."),
+ "zeta": ("lib", "Librería de Vazkii que necesita Quark para funcionar."),
+ "patchouli": ("lib", "Librería de libros y guías en el juego. La necesita Botania."),
+ "curios": ("lib", "Ranuras de accesorio (anillos, amuletos, cinturones). La necesita Botania."),
 }
 
 # Resource packs: descripción en español. Clave = nombre del archivo original.

@@ -2,23 +2,23 @@
 
 > *«…y de aquí en adelante, tierra desconocida.»*
 
-Modpack de exploración para **Minecraft 1.20.1** con **Forge**: 113 mods que rehacen
+Modpack de exploración para **Minecraft 1.20.1** con **Forge**: 121 mods que rehacen
 el mundo vanilla entero — cada estructura, las tres dimensiones y buena parte de los mobs.
 Sin tech ni automatización. Solo salir a ver qué hay, y sobrevivirlo.
 
 Este repo **no contiene los archivos** — guarda la lista con versión, URL y hash de cada uno
 ([`mods.json`](mods.json)) y un script que los descarga. Así el repo pesa kilobytes en vez de
-382 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
+416 MB, los diffs muestran exactamente qué cambió, y nadie redistribuye mods ajenos.
 
 | | |
 |---|---|
 | **Minecraft** | 1.20.1 |
 | **Mod loader** | Forge 47.x (última recomendada) |
-| **Mods** | 113 (119 automáticos + 7 manuales) |
+| **Mods** | 121 (125 automáticos + 9 manuales) |
 | **Resource packs** | 11 |
 | **Shaders** | 2 (opcional, uno por sistema) |
 | **RAM recomendada** | 6 GB mínimo, 8 GB cómodo |
-| **Peso en disco** | ~382 MB |
+| **Peso en disco** | ~416 MB |
 
 ---
 
@@ -38,7 +38,7 @@ dependencias: es todo librería estándar. Funciona igual en macOS, Linux y Wind
 Descarga todo en `./mods`, `./resourcepacks` y `./shaderpacks`, verificando el SHA1 de
 cada archivo. Si ya los tenías, solo baja lo que cambió.
 
-### 2. Los 7 mods que faltan
+### 2. Los 9 mods que faltan
 
 No están en Modrinth, hay que bajarlos a mano de CurseForge y ponerlos en `./mods`:
 
@@ -49,6 +49,8 @@ No están en Modrinth, hay que bajarlos a mano de CurseForge y ponerlos en `./mo
 - **Sky Villages**
 - **TLSkinCape (TLauncher)**
 - **Controllable**
+- **patchouli**
+- **curios**
 
 ### 3. Según tu launcher
 
@@ -165,7 +167,7 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 
 ### 🧭 Calidad de vida e interfaz
 
-*Información en pantalla y menos fricción.* — **25 mods**
+*Información en pantalla y menos fricción.* — **28 mods**
 
 | Mod | Qué hace | Fuente |
 |---|---|---|
@@ -184,25 +186,29 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 | [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed) | Plugin de JEI que explica qué hace cada efecto de poción y de dónde sale. | Modrinth · cliente |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Buscador de ítems y recetas. Imprescindible en cualquier pack con 100 mods. | Modrinth |
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom con una tecla, con el factor ajustable desde la rueda del mouse. Solo cliente. | Modrinth · cliente |
+| [just-enough-resources-jer](https://modrinth.com/mod/just-enough-resources-jer) | Muestra minerales y objetos en JEI con su lugar de generación. | Modrinth |
 | [Legendary Tooltips](https://modrinth.com/mod/legendary-tooltips) | Tooltips con marco decorado según la rareza del ítem, y más opciones de formato. | Modrinth · cliente |
 | [Oculus](https://modrinth.com/mod/oculus) | Port de Iris para Forge: es lo que hace que la carpeta `shaderpacks/` exista. Necesita Embeddium. | Modrinth · cliente |
 | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | Aviso en pantalla de todo lo que vas recogiendo. | Modrinth |
+| [quark](https://modrinth.com/mod/quark) | Mejoras pequeñas y pulido de vanilla sin cambiar la esencia. | Modrinth |
 | [Straw Statues](https://modrinth.com/mod/straw-statues) | Estatuas con la skin de cualquier jugador para decorar builds. | Modrinth |
 | [TLSkinCape (TLauncher)](https://www.curseforge.com/minecraft/search?search=TLSkinCape) | Skins y capas de TLauncher en cuentas no premium. Solo cliente, específico de TLauncher. | CurseForge |
 | [Trading Post](https://modrinth.com/mod/trading-post) | Bloque para comerciar con todos los aldeanos cercanos a la vez. | Modrinth |
 | [Traveler's Titles](https://modrinth.com/mod/travelers-titles) | Títulos tipo RPG al entrar a un bioma o dimensión. Es lo que le faltaba al resource pack Visual Titles. | Modrinth · cliente |
 | [Visual Workbench](https://modrinth.com/mod/visual-workbench) | La mesa de crafteo guarda los ítems dentro y los muestra encima. | Modrinth |
+| [waystones](https://modrinth.com/mod/waystones) | Piedras de retorno y teletransporte entre bases. Solo cliente. | Modrinth |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimapa en la esquina con waypoints, mobs y jugadores. | Modrinth |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Mapa a pantalla completa de todo lo explorado. Se integra con el minimapa. | Modrinth |
 
 ### 🪂 Mecánicas, movilidad y ambiente
 
-*Cosas nuevas para hacer y ver.* — **11 mods**
+*Cosas nuevas para hacer y ver.* — **13 mods**
 
 | Mod | Qué hace | Fuente |
 |---|---|---|
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Sonido ambiente dinámico según bioma, clima y hora. Solo cliente, y es el jar más pesado (85 MB). | Modrinth · cliente |
 | [Amendments](https://modrinth.com/mod/amendments) | Faroles de pared, velas de calavera, macetas y estandartes de techo. Salieron de Supplementaries en su 2.8.0 y viven acá. | Modrinth |
+| [botania](https://modrinth.com/mod/botania) | Magia basada en flores y maná: sin máquinas ni automatización. | Modrinth |
 | [Comforts](https://modrinth.com/mod/comforts) | Sacos de dormir (dormís sin cambiar el punto de respawn) y hamacas. | Modrinth |
 | [Diagonal Fences](https://modrinth.com/mod/diagonal-fences) | Las cercas conectan en diagonal. Suena tonto hasta que construís algo. | Modrinth |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | Render distance enorme: genera y dibuja terreno simplificado (LOD) mucho más allá de tu distancia normal. **Opcional** — mirá la nota abajo. | Modrinth · **opcional** |
@@ -210,12 +216,13 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 | [Easy Emerald](https://modrinth.com/mod/easy-emerald) | Forma sencilla de craftear esmeraldas, más bloques y herramientas de esmeralda. | Modrinth |
 | [Exposure](https://modrinth.com/mod/exposure) | Cámara de fotos con revelado real: sacás fotos y las colgás como cuadros. | Modrinth |
 | [Falling Leaves (NeoForge/Forge)](https://modrinth.com/mod/fallingleavesforge) | Partículas de hojas cayendo de los árboles. Solo cliente. | Modrinth · cliente |
+| [farmers-delight](https://modrinth.com/mod/farmers-delight) | Cocina, cultivos y bloques de granja para vivir de la tierra. | Modrinth |
 | [Hang Glider](https://modrinth.com/mod/hang-glider) | Ala delta para planear antes de conseguir la elytra. | Modrinth |
 | [Supplementaries](https://modrinth.com/mod/supplementaries) | Vanilla+ enorme: jarros, carteles indicadores, veletas, faroles de cuerda, pizarras y decenas de bloques más. | Modrinth |
 
 ### 📚 Librerías y dependencias
 
-*No aportan contenido: otros mods los necesitan para funcionar.* — **20 mods**
+*No aportan contenido: otros mods los necesitan para funcionar.* — **23 mods**
 
 | Mod | Qué hace | Fuente |
 |---|---|---|
@@ -228,17 +235,20 @@ Opciones → Resource Packs → moverlos a la derecha. El orden importa: **Faith
 | [CodeChicken Lib](https://modrinth.com/mod/codechicken-lib) | Librería de render, matemática 3D y networking. La usa Ender Storage. | Modrinth |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | Librería de AmbientSounds y otros mods de CreativeMD. | Modrinth |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | Librería para configurar estructuras y datapacks en runtime. | Modrinth |
+| [curios](https://modrinth.com/mod/curios) | Ranuras de accesorio (anillos, amuletos, cinturones). La necesita Botania. | Modrinth |
 | [ForgeEndertech](https://modrinth.com/mod/forgeendertech) | Librería base de los mods de Endertech (Large Ore Deposits). | Modrinth |
 | [Framework (MrCrayfish)](https://www.curseforge.com/minecraft/search?search=Framework) | Librería de MrCrayfish (Goblin Traders, Controllable y otros). | CurseForge |
 | [Geckolib](https://modrinth.com/mod/geckolib) | Motor de animaciones 3D. Lo usan casi todos los mods de mobs. | Modrinth |
 | [Iceberg](https://modrinth.com/mod/iceberg) | Librería de eventos y utilidades de render (Legendary Tooltips). | Modrinth |
 | [Konkrete](https://modrinth.com/mod/konkrete) | Librería de utilidades de interfaz. La necesita Just Zoom. | Modrinth |
 | [Moonlight Lib](https://modrinth.com/mod/moonlight) | Librería de registro dinámico y datapacks en runtime. | Modrinth |
+| [patchouli](https://modrinth.com/mod/patchouli) | Librería de libros y guías en el juego. La necesita Botania. | Modrinth |
 | [Placebo](https://modrinth.com/mod/placebo) | Librería de los mods de Shadows (Gateways, Apothic). | Modrinth |
 | [Prism](https://modrinth.com/mod/prism-lib) | Librería de manejo de color. Depende de Iceberg. | Modrinth · cliente |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | Librería de todos los mods de Fuzs (los 'Easy*', tooltips, etc). | Modrinth |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | Librería de configuración multiplataforma. | Modrinth |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | Librería de todos los mods de YUNG. | Modrinth |
+| [Zeta](https://modrinth.com/mod/zeta) | Librería de Vazkii que necesita Quark para funcionar. | Modrinth |
 
 ---
 
